@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.typekit.net/uqe2lqw.css">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>Dark Hall Coffee - About Us</title>
+</head>
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="assets/Dark Hall Video.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div class="content-wrapper">
+        <header id="main-header">
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <a href="index.html">DARK HALL</a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="menu.html" class="nav-link">menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://www.darkhallcoffeephx.com/" class="nav-link" target="_blank">order</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">about us</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        
+        <main>
+            <section class="about-section visible" style="margin-top: 4rem;">
+                <div class="about-container">
+                    <h2 class="about-title">DARK HALL COFFEE</h2>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p><strong>Plant-based Coffee Shop</strong><br>
+                            Established in 2018, Dark Hall Coffee is a multi-award winning, 100% plant based coffee shop and bakery in the heart of The Coronado Historic district in Phoenix, AZ. We use Novela Roasters and Maya Tea Co. for all of our delicious coffees and teas. Our plant based pastries are baked in-house daily from scratch and use the freshest seasonal ingredients available to us.</p>
+                            
+                        </div>
+                        <div class="about-image">
+                            <img src="assets/about_us.jpeg" alt="Dark Hall Coffee Shop">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NEWSLETTER SECTION (added to about page) -->
+            <section class="newsletter-section">
+                <div class="newsletter-container">
+                    <div class="newsletter-content">
+                        <h3 class="newsletter-title">NEWSLETTER</h3>
+                        <p class="newsletter-text">Sign up for our newsletter & get exclusive offers and invites!
+    </p>
+                        
+                        <form id="newsletterForm" class="newsletter-form" action="#" method="POST">
+                            <div class="form-group">
+                                <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email address" required>
+                                <button type="submit" class="submit-btn">Subscribe</button>
+                            </div>
+                            <div id="formMessage" class="form-message"></div>
+                        </form>
+                        <p class="newsletter-note">No spam, ever. Unsubscribe anytime.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="copyright">
+            <p>© Copyright 2025 Erin Igpit</p>
+            <p>This site is for educational purposes only.</p>
+        </footer>
+    </div>
+
+    <script src="carousel.js" defer></script>
+</body>
+</html>
