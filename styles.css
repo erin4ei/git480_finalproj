@@ -30,6 +30,11 @@
     border: 0;
 }
 
+::selection {
+    background-color: var(--color-green);
+    color: var(--color-white);
+}
+
 body {
     margin: 0;
     height: 100vh;
@@ -255,7 +260,7 @@ main {
     min-width: calc(33.333% - 1rem);
     background: var(--color-black);
     overflow: hidden;
-    border: 1px solid var(--color-white);
+    border: 1px solid var(--color-grey);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
 }
@@ -316,9 +321,9 @@ main {
 /* NAVIGATION BUTTONS */
 .carousel-btn {
     background: var(--color-black);
-    border: 1px solid var(--color-pink);
+    border: 1px solid var(--color-grey);
     color: var(--color-pink);
-    width: 42px;
+    width: 30px;
     height: 42px;
     cursor: pointer;
     font-size: 1.8rem;
@@ -704,9 +709,9 @@ main {
     align-items: center;
     justify-content: center;
     background: transparent;
-    border: 1px solid var(--color-pink);
+    border: 1px solid var(--color-green);
     border-radius: 50%;
-    color: var(--color-pink);
+    color: var(--color-green);
     transition: all 0.3s ease;
     text-decoration: none;
 }
@@ -718,10 +723,10 @@ main {
 }
 
 .social-link:hover {
-    background: var(--color-pink);
+    background: var(--color-green);
     color: var(--color-black);
     transform: translateY(-3px);
-    border-color: var(--color-pink);
+    border-color: var(--color-green);
 }
 
 /* RIGHT COLUMN - MAP WRAPPER */
